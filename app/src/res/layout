@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical">
+
+    <LinearLayout
+        android:id="@+id/panelContent"
+        android:layout_width="270dp"
+        android:layout_height="wrap_content"
+        android:background="#E612141A"
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GAME TURBO"
+            android:textColor="#00E5FF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1" />
+
+        <TextView
+            android:id="@+id/tvShizukuStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shizuku: Checking..."
+            android:textColor="#B0BEC5"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvThermalInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Suhu: --°C | Baterai: --%"
+            android:textColor="#E0F7FA"
+            android:textSize="11sp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSmartMode"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Mode Pintar: OFF"
+            android:textSize="11sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Game Visuals (Filter Warna)"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <Button
+                android:id="@+id/btnFilterNormal"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:text="Normal"
+                android:textSize="10sp"
+                android:padding="0dp" />
+
+            <Button
+                android:id="@+id/btnFilterVivid"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:text="Vivid"
+                android:textSize="10sp"
+                android:padding="0dp" />
+
+            <Button
+                android:id="@+id/btnFilterWarm"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:text="Warm"
+                android:textSize="10sp"
+                android:padding="0dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCrosshair"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:text="Toggle Crosshair (Bidikan)"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnAfkMode"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:text="Mode AFK (Gelapkan Layar)"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnFreeformApp"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:text="Buka Floating App (Shizuku)"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/edgeHandle"
+        android:layout_width="10dp"
+        android:layout_height="90dp"
+        android:background="#8000E5FF"
+        android:layout_marginStart="2dp" />
+
+</LinearLayout>
+￼Enter
